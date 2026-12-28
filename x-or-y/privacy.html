@@ -38,7 +38,7 @@
 <body>
 <main>
 <h1>Star Battle Puzzle: X or Y: Privacy Policy</h1>
-<p class="meta">Effective: <time datetime="2026-12-16">16 December 2026</time> · Last updated: <time datetime="2026-12-16">16 December 2026</time></p>
+<p class="meta">Effective: <time datetime="2026-12-29">29 December 2026</time> · Last updated: <time datetime="2026-12-29">29 December 2026</time></p>
 
 <p>This policy explains what information the Android game <strong>Star Battle Puzzle: X or Y</strong>
 (the “game”, package <code>com.xory.xorygrid</code>) uses, where it is stored and how you can
@@ -46,10 +46,10 @@ delete it. The game is published on Google Play by <strong>XorY Studio</strong>,
 developer based in India (“we”, “us”).</p>
 
 <div class="short">
-<p><strong>The short version:</strong> the game shows no ads, there is no account to create with us,
-and we don’t run any servers of our own. Your progress is stored on your phone. Two Google services
-are built in:</p>
+<p><strong>The short version:</strong> there is no account to create with us, and we don’t run any
+servers of our own. Your progress is stored on your phone. Three Google services are built in:</p>
 <ul>
+  <li><strong>Ads (Google AdMob).</strong> The game shows ads from Google AdMob: one you choose to watch for a hint and, now and then, one between boards. AdMob uses your device’s advertising ID and your approximate location from your IP address to show and measure ads. In the EEA, the UK and Switzerland you choose in the game whether ads may be personalised; anywhere, you can reset or delete the advertising ID in your phone’s settings. As a test, some players get no ads at all; whether a phone gets ads, and how often they play, is set by us with Google’s Firebase Remote Config (section 5).</li>
   <li><strong>Usage statistics (Google Analytics for Firebase).</strong> If it is on, the game tells
     us how it is played (boards started and solved, time, hints) without your name, an account or
     an advertising ID. Outside the European Economic Area, the United Kingdom and Switzerland, the
@@ -73,6 +73,11 @@ are built in:</p>
     you solved or covered with a streak freeze;</li>
   <li>your settings: theme, vibration, reduce motion, auto-✕, and your choice about usage
     statistics;</li>
+  <li>for ads, the counts that space them out: how many times the game has been opened, the boards
+    solved and the time played on boards since the last ad between boards, and how many played
+    today; a random number from 0 to 99, picked once, that decides whether this phone is in the
+    group that gets no ads (section 5); and Google’s record of your answer about ads, where you were
+    asked;</li>
   <li>any puzzle you left unfinished, so you can continue it.</li>
 </ul>
 <p>None of this includes your name, email address, contacts, location or any identifier for your
@@ -127,7 +132,9 @@ statistics</strong> switch. Until you touch it, the game uses a default for the 
 is in: <strong>off</strong> in the European Economic Area, the United Kingdom and Switzerland, and
 when the game can’t tell the country; <strong>on</strong> everywhere else. The game works out the
 country on your phone, from your mobile network or your SIM, and from nothing else: a phone or
-tablet with neither counts as “can’t tell”. We don’t send or store the country. Here the European
+tablet with neither counts as “can’t tell”. The statistics don’t send or store that country (the
+request for the game’s ad settings carries your language setting, which names a country; section 5).
+Here the European
 Economic Area includes the parts of its countries that have a country code of their own (such as
 Réunion or Åland), and the United Kingdom includes Gibraltar, Jersey, Guernsey and the Isle of
 Man. Whatever you choose stays chosen, including when you reset your progress. While the switch is
@@ -136,21 +143,33 @@ off, nothing in this section is collected or sent.</p>
 <ul>
   <li>which screens you open (Play, Daily, Progress, Settings, a board, the results, the rules);</li>
   <li>when you first see the rules, and when you finish the warm-up boards;</li>
-  <li>when you start, solve, give up on or leave a board: which board it was, its size and
-    difficulty, whether it was a warm-up, regular or daily board, whether you were continuing a
-    board you had left, how many boards you had solved before it, your points and league at the
+  <li>when you start, solve, give up on or leave a board, or the game goes into the background
+    with a board open: which board it was, its size and
+    difficulty, whether it was a warm-up, regular or daily board, where it comes in your first
+    boards (which of the three warm-up boards, or which of the first three boards after them),
+    whether you were continuing a board you had left, how many boards you had solved before it, your points and league at the
     time, the points it gained or cost you and your points afterwards, your time, the number of
-    hints and resets, how many pieces were placed, whether auto-✕ was on, and your daily
+    hints and resets, how many pieces were placed, how many squares you tapped and how long
+    before your first tap, whether auto-✕ was on, and your daily
     streak;</li>
-  <li>each hint you use: on which board, which hint it was on that board, and the time on the
-    clock;</li>
-  <li>that the game asked Google Play to show its rating card, and whether that was after your 3rd
+  <li>each hint you use: on which board, which hint it was on that board, the time on the clock,
+    and whether it was free or you watched an ad for it;</li>
+  <li>the ads: each time the game offers an ad for a hint, where it offered it and what came of it
+    (you watched it, closed it early or said no, or it could not play); each ad that plays, whether
+    it was for a hint or between boards, and Google’s estimate of what it earned, its currency and
+    how exact the estimate is; each ad that could not be loaded, with Google’s error code and the
+    kind of error it was (one of a fixed list of words, never Google’s own message); and each
+    time an ad between boards was due as you left a result screen, whether it played, and how many
+    boards, minutes and ads that day came before it;</li>
+  <li>that the game asked Google Play to show its rating card, and whether that was after your 5th
     or your 10th solved board (never whether the card appeared, or what you answered);</li>
   <li>whether signing in to Google Play Games worked (when the game starts, when you tap
     <strong>Sign in</strong>, or when you come back to the game having signed in somewhere else)
     and whether your saved progress could then be read: a yes or a no, never your Play Games name
     or account;</li>
-  <li>the league you are in and the theme you play in.</li>
+  <li>the league you are in, the theme you play in, whether your phone is in the group that gets ads
+    or the group that gets none (section 5), and a short code for the ad settings in force (such as
+    how many boards and minutes between ads).</li>
 </ul>
 <p><strong>Google’s software adds:</strong></p>
 <ul>
@@ -166,7 +185,8 @@ off, nothing in this section is collected or sent.</p>
 </ul>
 <p><strong>It never includes</strong> your name, email address, Google account or Play Games
 identity, your contacts, your exact location, or an <strong>advertising ID</strong>: the game
-switches advertising-ID collection off and doesn’t ask Android for permission to read it.</p>
+switches advertising-ID collection off for these statistics. Only Google’s ad software reads the
+advertising ID, for the ads (section 5).</p>
 <p><strong>Measuring our own ads.</strong> We advertise the game with Google Ads. If you install the
 game after tapping one of those ads, Google Play passes the game an identifier for that ad click.
 While usage statistics are on, Google uses it to tell our Google Ads account that the ad led to an
@@ -193,15 +213,66 @@ game are kept with that same ID until 2 months after that copy was last played. 
 longer contain an identifier (how many boards were solved in a week, for example) are kept
 longer.</p>
 
-<h2>5. What we do not do</h2>
+<h2>5. Ads (Google AdMob)</h2>
+<p>The game includes Google’s <strong>Mobile Ads SDK</strong> and <strong>User Messaging
+Platform</strong> (Google AdMob), which are provided by Google and handled under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p><strong>Which ads.</strong> For a hint you can choose to watch an ad: the button says so, a question before the ad says what you get, and nothing plays
+unless you tap <strong>Watch ad</strong>. If no ad is available, the hint is free, and your points
+work the same whichever way a hint was paid for. Now and then, after you solve a board and move on,
+an ad may play between boards. Ads never play as a board starts or as the game opens, and every
+board can be played without watching one. The warm-up boards have no ads. As a test, some players
+get no ads at all, so that we can see how ads change the game for those who do.</p>
+<p><strong>How ads are set.</strong> Whether ads play at all, which share of players gets
+none, and how often ads between boards may play are settings we change from
+<strong>Google’s Firebase Remote Config</strong>, without a new version of the game. Each
+time the game starts it asks Firebase for the current settings (Firebase goes
+to the network at most about once an hour and otherwise answers from the
+copy on your phone). That request carries: a random <strong>Firebase installation
+ID</strong>, which stands for this installation of the game and not for you or your
+phone, and a token that goes with it; the game’s package name, version and
+build, the version of Firebase’s software, and the game’s own Firebase keys
+and signing certificate; your phone’s Android version, time zone and language
+setting (a language and the country that goes with it, such as English
+(India)); and, as with any request, the IP address it comes from. If usage
+statistics are on (section 4), Firebase also adds the user properties listed
+there (league, theme, ads group and ad settings) and when the game was first
+opened. The request is made whether or not usage statistics are on, because
+the game needs the settings to work, and it is not used for advertising.
+Google handles it for us and keeps the installation ID until we ask for it to
+be deleted. Settings that arrive while you are playing a board wait until
+that board is over.</p>
+<p><strong>What Google’s ad software collects</strong> when it asks for an ad or shows one, as Google
+describes it: your device’s <strong>advertising ID</strong> and Android’s app set ID, your
+<strong>approximate location</strong> worked out from your IP address, how you interact with ads
+(that an ad was shown, tapped or watched), and diagnostic information about the game and your
+device. Google uses it to show and measure ads, to prevent fraud and, where you have not refused it,
+to personalise ads. It is encrypted in transit. See
+<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google’s
+description</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses
+information from sites or apps that use our services</a>.</p>
+<p><strong>Your choices.</strong> In the European Economic Area, the United Kingdom and Switzerland,
+Google’s consent form asks whether ads may be personalised and whether your device’s information
+may be used for ads. It appears over the game’s home screen, never the first time you open the game
+and never before you have finished the warm-up boards; until you answer, the game shows no ads and
+hints are free. You can change your answer at any time in the game’s <strong>Settings → Ad privacy
+choices</strong>. Elsewhere, ads may be personalised using the advertising ID. Anywhere, you can
+reset or delete your advertising ID in your phone’s settings (on most phones <strong>Settings →
+Privacy → Ads</strong>, or <strong>Settings → Google → Ads</strong>).</p>
+<p><strong>Who handles it.</strong> Google. In our AdMob account we see totals (how many ads were
+shown and what they earned), never who saw them. The usage statistics in section 4 count the ads
+that play without your advertising ID.</p>
+
+<h2>6. What we do not do</h2>
 <ul>
-  <li>We don’t show ads in the game, and we don’t collect your device’s advertising ID.</li>
+  <li>We don’t collect your device’s advertising ID ourselves: only Google’s ad software reads it,
+    to show and measure ads (section 5).</li>
   <li>We don’t add crash-reporting tools of our own.</li>
   <li>We don’t sell or rent your information, and we don’t share it with anyone except Google, as
-    described in sections 3 and 4.</li>
+    described in sections 3, 4 and 5.</li>
   <li>We don’t have accounts, servers or databases of our own. What we can see is the statistics
-    described in section 4, in Google Analytics and in our Google Ads account, and they don’t tell
-    us who you are.</li>
+    described in section 4, in Google Analytics and in our Google Ads account, and the ad totals in
+    our AdMob account (section 5), and they don’t tell us who you are.</li>
 </ul>
 <p>Google Play gives every developer aggregated statistics (such as install counts) and crash and
 performance reports from users who have chosen to share usage and diagnostics data with Google.
@@ -209,7 +280,7 @@ These reports don’t identify you to us.</p>
 <p>If you email us, we use your email address and message only to reply to you, and we delete them
 when they are no longer needed for that.</p>
 
-<h2>6. Deleting your data</h2>
+<h2>7. Deleting your data</h2>
 <ul>
   <li><strong>On your phone:</strong> open the game’s <strong>Settings → Reset progress</strong>, or
     uninstall the game. Uninstalling removes all of the game’s files from your phone.</li>
@@ -218,6 +289,10 @@ when they are no longer needed for that.</p>
     goes with them when you uninstall the game or clear its data. Statistics already sent carry no
     name or account, so we can’t tell which ones came from you and can’t pick yours out to delete;
     Google deletes them after 2 months (section 4).</li>
+  <li><strong>Ads:</strong> reset or delete your advertising ID in your phone’s settings, and in the
+    European Economic Area, the United Kingdom and Switzerland change your answer in
+    <strong>Settings → Ad privacy choices</strong> (section 5). Uninstalling the game removes its ad
+    counts and Google’s record of your answer from your phone.</li>
   <li><strong>Google Play Games:</strong> you can delete this game’s saved data, or your whole Play
     Games account, from your <a href="https://play.google.com/games/profile">Play Games profile</a>
     or the Play Games settings on your phone, or from your
@@ -231,35 +306,37 @@ when they are no longer needed for that.</p>
     contact details for you, so we will explain how to delete your data with the tools above.</li>
 </ul>
 
-<h2>7. Children</h2>
+<h2>8. Children</h2>
 <p>The game isn’t directed at children under 13, and we don’t knowingly collect personal
 information from children. The usage statistics in section 4 carry no name or contact details, and
-the only other data that leaves the device goes to Google, as described in section 3. If you
+the only other data that leaves the device goes to Google, as described in sections 3 and 5. If you
 believe a child has used the game and you want their data removed, email
 <a href="mailto:sahilmohindroo@gmail.com">sahilmohindroo@gmail.com</a> and we will help you remove
-it with the tools in section 6.</p>
+it with the tools in section 7.</p>
 
-<h2>8. Security</h2>
-<p>Your data stays on your device except for what Google Analytics for Firebase, Google Play Games
-and Android backup handle, and any rating you choose to leave through Google Play; all are Google
-services that encrypt data in transit. The game asks Android for internet access, to see whether
-the phone is online, and to keep the phone awake briefly while it sends statistics; to read how it
-was installed from Google Play; and for vibration. It uses the internet only for the Google
+<h2>9. Security</h2>
+<p>Your data stays on your device except for what Google AdMob, Google Analytics for Firebase, Firebase
+Remote Config, Google Play Games and Android backup handle, and any rating you choose to leave through Google Play; all
+are Google services that encrypt data in transit. The game asks Android for internet access, to see
+whether the phone is online, and to keep the phone awake briefly while it sends statistics; to read
+how it was installed from Google Play; for vibration; and, for Google’s ad software, for the
+advertising ID, for basic information about the phone’s mobile network, and to run short tasks in
+the background. It uses the internet only for the Google
 services described in this policy. The <strong>Privacy policy</strong> link in the game’s Settings
 opens this page in your browser.</p>
 
-<h2>9. Changes to this policy</h2>
-<p>If the game starts using information in a new way, for example if a future version shows ads
-in the game, we will update this page before that version is released and change the date at the
-top.</p>
+<h2>10. Changes to this policy</h2>
+<p>If the game starts using information in a new way, for example if a future version adds
+purchases or another kind of ad, we will update this page before that version is released and
+change the date at the top.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>XorY Studio, India<br>
 Email: <a href="mailto:sahilmohindroo@gmail.com">sahilmohindroo@gmail.com</a><br>
 This policy: <a href="https://sahilmohindroo.github.io/xory/x-or-y/privacy.html">https://sahilmohindroo.github.io/xory/x-or-y/privacy.html</a></p>
 
 <footer>
-<p><a href="../">XorY Studio</a> · Last updated <time datetime="2026-12-16">16 December 2026</time></p>
+<p><a href="../">XorY Studio</a> · Last updated <time datetime="2026-12-29">29 December 2026</time></p>
 </footer>
 </main>
 </body>
